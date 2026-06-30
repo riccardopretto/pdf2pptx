@@ -1,5 +1,3 @@
-I'll write it as a standard GitHub `README.md`.
-
 # PDF to PowerPoint Converter
 
 A simple Python script that converts every page of a PDF into a PowerPoint (`.pptx`) presentation.
