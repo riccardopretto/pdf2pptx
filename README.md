@@ -29,13 +29,13 @@ pip install pymupdf python-pptx
 Run the script from the command line and provide the path to your PDF file:
 
 ```bash
-python pdf_to_ppt.py "path/to/document.pdf"
+python3 pdf2ppt.py "path/to/document.pdf"
 ```
 
 ### Example
 
 ```bash
-python pdf_to_ppt.py report.pdf
+python3 pdf2ppt.py report.pdf
 ```
 
 The output will be created alongside the original PDF:
