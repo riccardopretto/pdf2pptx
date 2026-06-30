@@ -59,9 +59,9 @@ report.pptx
 The rendering quality is controlled by this line:
 
 ```python
-mat = fitz.Matrix(7, 7)
+QUALITY = 7
 ```
 
-Increasing the values (for example `10, 10`) produces higher-quality slides but increases file size and conversion time.
+Increasing the value (for example `10`) produces higher-quality slides but increases file size and conversion time.
 
 Lower values create smaller PowerPoint files but reduce image quality.

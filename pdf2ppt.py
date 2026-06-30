@@ -4,6 +4,7 @@ import io
 import os
 import argparse
 
+QUALITY = 7 #increase this values for higher quality -> 7 is already really good
 
 parser = argparse.ArgumentParser(description="Convert PDF pages to pptx slides.")
 parser.add_argument(
@@ -34,7 +35,7 @@ prs.slide_height = int(pdf_height * scale)
 blank_layout = prs.slide_layouts[6]
 
 for page in doc:
-    mat = fitz.Matrix(7, 7)  #increase this values for higher quality
+    mat = fitz.Matrix(QUALITY, QUALITY)
     pix = page.get_pixmap(matrix=mat)
 
     img_stream = io.BytesIO(pix.tobytes("png"))
